@@ -1,0 +1,267 @@
+/* Theme: Primary #B76E79 | Secondary #F7D1CD | Accent #6A0572 | BG #FFF | Text #2C2C2C */
+
+/* Navbar refine style */
+.navbar {
+    padding: 1rem 0;
+    background: linear-gradient(180deg, rgba(247, 209, 205, 0.72) 0%, rgba(255, 255, 255, 0.96) 100%) !important;
+    backdrop-filter: blur(4px);
+    border-bottom: 2px solid #F7D1CD;
+    box-shadow: 0 4px 20px rgba(183, 110, 121, 0.08);
+    position: relative;
+    z-index: 1200;
+}
+
+.navbar-brand span {
+    color: #6A0572;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.navbar .nav-link {
+    color: #2C2C2C !important;
+    font-weight: 500;
+    padding: 0.5rem 0.85rem !important;
+    border-radius: 8px;
+    transition: color 0.2s, background 0.2s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #6A0572 !important;
+    background: rgba(247, 209, 205, 0.45);
+}
+
+.navbar .nav-link.active {
+    color: #B76E79 !important;
+    font-weight: 600;
+}
+
+.navbar .dropdown-menu {
+    border: 1px solid rgba(183, 110, 121, 0.35);
+    border-radius: 12px;
+    padding: 0.5rem 0;
+    margin-top: 0.5rem;
+    background: linear-gradient(180deg, #fff7f6 0%, #ffffff 100%);
+    box-shadow: 0 16px 34px rgba(106, 5, 114, 0.2);
+    z-index: 1300;
+}
+
+.navbar .dropdown-item {
+    color: #2C2C2C;
+    padding: 0.45rem 1.25rem;
+    font-weight: 500;
+}
+
+.navbar .dropdown-item:hover {
+    background: rgba(247, 209, 205, 0.75);
+    color: #6A0572;
+}
+
+.search-input {
+    border: 1px solid #F7D1CD;
+    border-radius: 50px;
+    padding: 0.5rem 1rem;
+    max-width: 200px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-input:focus {
+    border-color: #B76E79;
+    box-shadow: 0 0 0 3px rgba(183, 110, 121, 0.2);
+    outline: none;
+}
+
+.btn-search {
+    background: linear-gradient(135deg, #B76E79 0%, #a55d68 100%);
+    color: #FFF !important;
+    border: none;
+    border-radius: 50px;
+    padding: 0.5rem 1.15rem;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-search:hover {
+    background: #6A0572;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(106, 5, 114, 0.25);
+}
+
+/* Footer modern grid */
+.footer-section {
+    background: linear-gradient(180deg, #F7D1CD 0%, rgba(247, 209, 205, 0.85) 100%);
+    padding: 80px 0 20px;
+    border-top: 1px solid rgba(183, 110, 121, 0.2);
+}
+
+.footer-logo {
+    color: #6A0572;
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: -0.02em;
+}
+
+.footer-section p {
+    color: #2C2C2C;
+    opacity: 0.92;
+    line-height: 1.65;
+}
+
+.footer-heading {
+    color: #B76E79;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.footer-heading::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 40px;
+    height: 2px;
+    background-color: #6A0572;
+    border-radius: 2px;
+}
+
+.footer-links a {
+    color: #2C2C2C;
+    text-decoration: none;
+    transition: color 0.2s, padding-left 0.2s;
+}
+
+.footer-links a:hover {
+    color: #6A0572;
+    padding-left: 4px;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-bottom {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(106, 5, 114, 0.12);
+    text-align: center;
+}
+
+.copyright {
+    color: #2C2C2C;
+    opacity: 0.85;
+    font-size: 0.9rem;
+}
+
+.rounded-pill-start {
+    border-top-left-radius: 50px !important;
+    border-bottom-left-radius: 50px !important;
+    border: 1px solid #B76E79;
+    background: #FFF;
+}
+
+.rounded-pill-end {
+    border-top-right-radius: 50px !important;
+    border-bottom-right-radius: 50px !important;
+    background: linear-gradient(135deg, #B76E79 0%, #9e5a63 100%) !important;
+    border: none;
+    color: #FFF !important;
+    font-weight: 600;
+}
+
+.rounded-pill-end:hover {
+    background: #6A0572 !important;
+}
+/*  contact page styling */
+ body {
+            background-color: #fff;
+            color: #2C2C2C;
+        }
+
+        /* Banner */
+        .contact-banner {
+           background: linear-gradient(
+    105deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(247, 209, 205, 0.45) 45%,
+    rgba(106, 5, 114, 0.12) 100%
+  ), url('img/cont.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color:  #6A0572;
+        }
+
+        .contact-banner h1 {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        /* Form Section */
+        body {
+            background-color: #FFF;
+            color: #2C2C2C;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .contact-banner {
+            background: linear-gradient(135deg, #B76E79, #6A0572);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact-section {
+            padding: 50px 0;
+        }
+
+        .contact-card {
+            background: #F7D1CD;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .form-control {
+            border-radius: 10px;
+        }
+
+        .btn-custom {
+            background-color: #B76E79;
+            color: white;
+            border-radius: 25px;
+            padding: 10px 25px;
+        }
+
+        .btn-custom:hover {
+            background-color: #6A0572;
+        }
+
+        .info-box {
+            background: white;
+            border-left: 5px solid #6A0572;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .map {
+            border-radius: 15px;
+            overflow: hidden;
+            margin-top: 20px;
+        }
+
+        .success-msg {
+            display: none;
+            color: green;
+            margin-top: 10px;
+        }
+
+        .error {
+            color: red;
+            font-size: 14px;
+        }
